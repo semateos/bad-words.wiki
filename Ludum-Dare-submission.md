@@ -1,0 +1,1 @@
+We submitted to Ludum Dare at 9pm 4-20-2015 with commit # 008438bf72c7d77559e2336b50d7c98c006efc69 "fix gifBomb text"
